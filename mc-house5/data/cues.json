@@ -1,0 +1,330 @@
+[
+ {
+  "t": 0.15,
+  "sfx": "score",
+  "scene": "h5_hook_3d",
+  "name": "bloom"
+ },
+ {
+  "t": 0.6,
+  "sfx": "pluck",
+  "scene": "h5_hook_3d"
+ },
+ {
+  "t": 8.464,
+  "sfx": "ding",
+  "scene": "h5_hook_3d"
+ },
+ {
+  "t": 20.052,
+  "sfx": "whoosh",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 20.232,
+  "sfx": "score",
+  "scene": "h5_step1_3d",
+  "name": "beyond"
+ },
+ {
+  "t": 20.502,
+  "sfx": "pop",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 22.352,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 22.692,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 23.032,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 23.372,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 23.712,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 30.991,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 31.582,
+  "sfx": "place",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 32.37,
+  "sfx": "ding",
+  "scene": "h5_step1_3d"
+ },
+ {
+  "t": 39.759,
+  "sfx": "whoosh",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 39.939,
+  "sfx": "score",
+  "scene": "h5_step2_3d",
+  "name": "chain"
+ },
+ {
+  "t": 40.209,
+  "sfx": "pop",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 42.059,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 42.399,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 42.739,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 43.079,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 43.419,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 53.692,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 54.446,
+  "sfx": "place",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 55.452,
+  "sfx": "ding",
+  "scene": "h5_step2_3d"
+ },
+ {
+  "t": 64.909,
+  "sfx": "whoosh",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 65.089,
+  "sfx": "score",
+  "scene": "h5_step3_3d",
+  "name": "beyond"
+ },
+ {
+  "t": 65.359,
+  "sfx": "pop",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 67.209,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 67.549,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 67.889,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 68.229,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 68.569,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 78.333,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 79.059,
+  "sfx": "place",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 80.028,
+  "sfx": "ding",
+  "scene": "h5_step3_3d"
+ },
+ {
+  "t": 89.134,
+  "sfx": "whoosh",
+  "scene": "h5_blueprint_2d"
+ },
+ {
+  "t": 89.314,
+  "sfx": "score",
+  "scene": "h5_blueprint_2d",
+  "name": "chain"
+ },
+ {
+  "t": 89.584,
+  "sfx": "click",
+  "scene": "h5_blueprint_2d"
+ },
+ {
+  "t": 98.086,
+  "sfx": "pop",
+  "scene": "h5_blueprint_2d"
+ },
+ {
+  "t": 104.577,
+  "sfx": "ding",
+  "scene": "h5_blueprint_2d"
+ },
+ {
+  "t": 108.805,
+  "sfx": "whoosh",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 108.985,
+  "sfx": "score",
+  "scene": "h5_step4_3d",
+  "name": "beyond"
+ },
+ {
+  "t": 109.255,
+  "sfx": "pop",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 111.105,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 111.445,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 111.785,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 112.125,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 112.465,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 121.109,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 121.775,
+  "sfx": "place",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 122.663,
+  "sfx": "ding",
+  "scene": "h5_step4_3d"
+ },
+ {
+  "t": 130.995,
+  "sfx": "whoosh",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 131.175,
+  "sfx": "score",
+  "scene": "h5_step5_3d",
+  "name": "peak"
+ },
+ {
+  "t": 132.895,
+  "sfx": "place",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 133.295,
+  "sfx": "place",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 133.695,
+  "sfx": "place",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 134.095,
+  "sfx": "place",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 143.393,
+  "sfx": "ding",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 146.3,
+  "sfx": "confetti",
+  "scene": "h5_step5_3d"
+ },
+ {
+  "t": 153.355,
+  "sfx": "whoosh",
+  "scene": "h5_recap_2d"
+ },
+ {
+  "t": 153.535,
+  "sfx": "score",
+  "scene": "h5_recap_2d",
+  "name": "outro"
+ },
+ {
+  "t": 153.755,
+  "sfx": "pluck",
+  "scene": "h5_recap_2d"
+ },
+ {
+  "t": 164.536,
+  "sfx": "pop",
+  "scene": "h5_recap_2d"
+ }
+]
