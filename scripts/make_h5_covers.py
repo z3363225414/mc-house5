@@ -59,7 +59,7 @@ def build_split_cover(before_png, after_png, out_png, w, h):
 
     # Subtle bottom dark gradient so bold title pops cleanly without hiding the houses
     for y in range(int(h * 0.62), h):
-        f = (y - h * 0.62) / (h * 0.38)
+        f = max(0.0, (y - h * 0.62) / (h * 0.38))
         d.line([(0, y), (w, y)], fill=(12, 10, 8, int(218 * (f ** 1.15))))
 
     # Crisp diagonal golden-white divider slash
